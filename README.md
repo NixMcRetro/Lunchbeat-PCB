@@ -1,5 +1,5 @@
 
-lunchbeat - 1bit groovebox - PCB version
+Lunchbeat - 1-Bit Groovebox - PCB Version
 ========================================
 by Jan Cumpelik (jan@buranelectrix.com)
 
@@ -24,7 +24,7 @@ The PCB layout and schematics are released under cc-by-sa 3.0 license.
 
 more info: www.buranelectrix.com
 
-## Browser adaptation
+## Browser Adaptation
 
 [Play Lunchbeat Web on McRetro.net](https://mcretro.net/homepages/lunchbeat/)
 
